@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olive Green Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background-color: #b5c18e;
+            color: #000;
+        }
+
+        /* Header */
+        header {
+            padding: 50px 20px;
+            text-align: center;
+            border-bottom: 4px solid #6b8e23;
+        }
+
+        header h1 {
+            font-size: 36px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #dbe4c6;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            margin: 0 15px;
+            color: #000;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #6b8e23;
+        }
+
+        /* Sections */
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 50px 20px;
+        }
+
+        section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+
+        /* About */
+        .about p {
+            text-align: center;
+            font-size: 17px;
+            line-height: 1.7;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* Skills */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .skill {
+            background-color: #dbe4c6;
+            margin: 10px;
+            padding: 15px 25px;
+            border-radius: 25px;
+            border: 2px solid #6b8e23;
+            font-weight: 600;
+        }
+
+        /* Cards (Projects & Education) */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #dbe4c6;
+            padding: 25px;
+            border-radius: 10px;
+            border: 2px solid #6b8e23;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        .card button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            border: none;
+            background-color: #6b8e23;
+            color: #000;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .card button:hover {
+            background-color: #556b2f;
+        }
+
+        /* Contact */
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            font-size: 17px;
+            margin-bottom: 10px;
+        }
+
+        .contact button {
+            padding: 12px 30px;
+            background-color: #6b8e23;
+            border: none;
+            color: #000;
+            font-size: 16px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .contact button:hover {
+            background-color: #556b2f;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #6b8e23;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-weight: 600;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            nav a {
+                display: block;
+                margin: 8px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1> I'm Dharshini S S</h1>
+        <p>Computer Science Student | Aspiring Full Stack Developer</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>
+            I am very interested in full stack development and enjoy learning both
+            front-end and back-end technologies. I have knowledge of UI design using
+            Figma and a basic background understanding of web development concepts.
+            I am continuously improving my skills by practicing and working on small projects.
+        </p>
+        <br>
+        <br>
+        <hr>
+        <hr>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2>Education</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Bachelor of Engineering (B.E.)</h3>
+                <p><strong>College:</strong> Bannari Amman Institute of Technology</p>
+                <p><strong>Branch:</strong> Computer Science Engineering</p>
+                <p><strong>Duration:</strong> 2024 – 2028</p>
+            </div>
+        </div>
+    </section>
+    <hr>
+    <hr>
+
+    <!-- Skills -->
+    <section id="skills">
+  
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <div class="skill">C Programming</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Basic Python</div>
+            <div class="skill">Basic Java</div>
+            <div class="skill">Figma (UI Design)</div>
+            <div class="skill">Git Basics</div>
+        </div>
+    </section>
+      <hr>
+      <hr>
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Personal Portfolio</h3>
+                <p>Responsive portfolio website using HTML and CSS.</p>
+                <button>View Project</button>
+            </div>
+
+            <div class="card">
+                <h3>Simple Music App</h3>
+                <p>Created a music app with basic features such as playing and pausing songs. The project helped me understand UI design and basic app functionality.</p>
+                <button>View Project</button>
+            </div>           
+            
+               
+            </div>
+        </div>
+    </section>
+    <hr>
+    <hr>
+    <section id="certifications">
+    <h2>Certifications</h2>
+    <div class="projects">
+        <div class="project-card">
+            <h3>Microsoft Office</h3>
+            <p>Offline Certification</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Tally</h3>
+            <p>Offline Certification</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Oracle</h3>
+            <p>Online Certification</p>
+        </div>
+    </div>
+</section>
+<hr>
+<hr>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <p>Email: dharshiniss.cs24@bitsathy.ac.in</p>
+        <p>Phone: +91 12345 67890</p>
+        <button>Contact Me</button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Dharshini S S | Portfolio Website</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
